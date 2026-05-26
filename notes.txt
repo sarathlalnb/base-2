@@ -1,0 +1,99 @@
+    NEXT JS
+        ---------------
+
+    1. Next.js is a React framework used to build fast, SEO-friendly web applications. Developed by Vercel
+
+    2. Feature of Next.js?
+        - Server-Side Rendering (SSR) : HTML of a page is generated on the server and sent to the browser,
+        - Static Site Generation (SSG): HTML pages are generated at build time, not on every user request.
+        - File-based routing  : 
+        - API routes (backend inside frontend)
+        - Excellent SEO
+        - Production-ready by default
+    3. Next.js vs React
+        | React            | Next.js            |
+        | ---------------- | ------------------ |
+        | CSR only         | CSR + SSR + SSG    |
+        | Manual routing   | File-based routing |
+        | SEO setup needed | SEO friendly       |
+        | Frontend only    | Full-stack         |
+    4. Install & Create Next.js App : npx create-next-app@latest my-next-app  - 16
+                                                                              - 19
+    5. To run app : npm run dev, open browser http://localhost:3000/
+    6. Files & Folder Structure
+
+
+        - tsconfig.json : ts configuration file
+        - postcss.config.mjs : tailwind configuration file
+        - package.json : project npm configuration file
+        - next.config.ts : nextjs configuration file
+        - app folder 
+            - global.css : tailwind CSS file
+            - layout.tsx : common html element to be present in all pages of app
+            - page.tsx : 
+
+    7. Routing : file-based, meaning routes are created automatically based on the folder and file structure
+        - Types of Routing
+            1. App Router : Routing is handled inside the app/ directory.
+                - app/page.tsx  →  /
+                - Static Routes : Create a folder → add page.tsx.
+                    - app/about/page.tsx → /about
+                - Nested Routes : Folders inside folders create nested routes.
+                    - ex : app/dashboard/settings/page.tsx : url - app/dashboard/settings/page.tsx
+                - Layouts : Layouts wrap pages and do not reload during navigation. ex: app/layout.tsx
+                - Navigation : Using Link, Client-side navigation, No page reload
+                - Dynamic Routes : it should Use square brackets [ ]
+                - Not Found (404) : ex: app/not-found.tsx, Automatically shown for invalid routes.
+                - To get dynamic variable from a url in component use params props, params return promise 
+                - Loading : create loading.tsx in each async function folder
+                - useRouter hook : used to navigate from one page to another in compoenent, it has to import from 'next/navigation' if its a client compoenent, else 'next/router' if its a server compoenent
+            2. Pages Router
+
+
+
+
+
+
+
+
+
+
+
+    ---------------
+
+    ts
+
+    TypeScript is a strongly typed superset of JavaScript developed by Microsoft. It adds static typing, interfaces, and advanced tooling on top of JavaScript, helping you catch errors early and write more scalable code.
+
+
+    TypeScript = JavaScript + Types
+
+It compiles into plain JavaScript
+
+Used heavily in frameworks like Angular, React (with TS), and Next.js
+
+✅ Catch errors at compile time
+
+✅ Better code readability
+
+✅ Autocomplete & IntelliSense
+
+✅ Easier to maintain large apps (MERN, enterprise apps)
+
+
+let name: string = "Sarath";
+let age: number = 50;
+let isActive: boolean = true;
+
+let numbers: number[] = [1, 2, 3];
+let names: string[] = ["A", "B"];
+
+let a1 :any[] = [1,"aa",true]
+
+
+
+function add (a:number,b:number) : number  =>{
+    return (a+b)
+}
+
+add(5,3)
